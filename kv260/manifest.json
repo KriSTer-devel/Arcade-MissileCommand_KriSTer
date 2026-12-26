@@ -1,0 +1,23 @@
+{
+  "core_id": "missilecommand",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-MissileCommand_KriSTer",
+  "name": "Missile Command",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer.git",
+  "upstream_commit": "5c0e6d4530d251e0da93477cacff1e152c564539",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_missilecommand_kv260.tcl",
+  "rtl_file_count": 16,
+  "pll": {
+    "vco_mhz": 850.0,
+    "err_pct": 0.0,
+    "mult_f": 17.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 42.5,
+    "clk1_divide": 85,
+    "clk2_divide": 42
+  },
+  "verification_status": "VERILATOR SIM PASS (pending Vivado .bit.bin + morning KV260 HDMI test)",
+  "hdmi_status": "Verilator PASS: 771 HS, 2 VS frames, 694 DE lines, AR=4:3 (20.000MHz PLL, 0.000% err)"
+}
